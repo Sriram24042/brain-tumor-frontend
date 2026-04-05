@@ -14,6 +14,7 @@ import {
 import { CloudUpload, CheckCircle } from '@mui/icons-material';
 import axios from 'axios';
 import { motion } from 'framer-motion';
+import { Analytics } from '@vercel/analytics/react';
 
 const API_BASE = (import.meta.env.VITE_API_URL || 'http://localhost:8000').replace(/\/$/, '');
 
@@ -590,6 +591,7 @@ function App() {
           </Box>
         </Container>
       </Box>
+      <Analytics />
     </ThemeProvider>
   );
 }
